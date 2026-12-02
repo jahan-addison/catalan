@@ -105,7 +105,7 @@ npm run build                                 # dist/
 npm run screenshots                           # Playwright, every page at desktop and phone widths
 ```
 
-Posts render with markdown-it and KaTeX, then DOMPurify, and are set in KaTeX's own fonts so prose and math match.
+Posts render with markdown-it and KaTeX, then DOMPurify, and are set in KaTeX's fonts so prose and math match.
 
 Four build settings, in `frontend/.env.local` or as Docker `--build-arg`s. A `--build-arg` wins when both are set. Start from the template:
 
@@ -204,7 +204,7 @@ docker save catalan:$TAG catalan-proxy:$TAG | gzip | ssh user@server 'gunzip | d
 
 ## Reviewing and removing posts
 
-The API can't delete posts. Reports arrive by email through the site's report links, with the post's id in the subject. The operator CLI in `admin/` doesn't wait for one: it browses every post, unlisted ones included, and removes posts for abuse or illegal content directly from the database, alongside the running server.
+The API can't delete posts. Reports arrive by email through the site's report links, with the post's id in the subject. The operator CLI in `admin/` browses every post, unlisted ones included, and removes posts for abuse or illegal content directly from the database, alongside the running server.
 
 ```bash
 # on the server

@@ -15,7 +15,7 @@ There are three commands:
 * `show` - print a post and every edit of it
 * `remove` - remove a post, and optionally its edits
 
-Waiting for a report means you only see what someone else noticed, so `list` is for reading everything now and then, on your own schedule.
+`list` is for reading every post now and then, not only the ones someone reports.
 
 ## Commands
 

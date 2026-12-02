@@ -5,11 +5,11 @@
   </picture>
 </div>
 
-Catalan is a stateless pastebin for math - write Markdown and LaTeX, then share the link. It's my own version of [mathb](https://github.com/susam/mathb), the now discontinued math pastebin.
+Catalan is a stateless pastebin for math - write Markdown and LaTeX, then share the link. It's my version of [mathb](https://github.com/susam/mathb), the now discontinued math pastebin.
 
 * C++20 API with Crow and SQLite
 * Svelte and TypeScript, built with Vite
-* Math by KaTeX, typeset in its own Computer Modern fonts
+* Math by KaTeX, typeset in its Computer Modern fonts
 * Caddy for HTTPS, all in Docker
 
 > 📖 [API reference](api.md) - [Development](development.md)

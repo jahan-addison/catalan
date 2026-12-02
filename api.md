@@ -1,8 +1,8 @@
 # API Reference
 
-Catalan's API stores Markdown and LaTeX posts and gives each one a link. It's served at `https://api.example.com/v1`, and on the site's own origin at `https://example.com/v1`, which is what the frontend uses. Requests and responses are JSON.
+Catalan's API stores Markdown and LaTeX posts and gives each one a link. It's served at `https://api.example.com/v1`, and on the site's origin at `https://example.com/v1`, which is what the frontend uses. Requests and responses are JSON.
 
-* There are no accounts, sessions, or cookies - every request stands on its own
+* There are no accounts, sessions, or cookies - each request is independent
 * Posts are immutable - once created, a post never changes, and "editing" one creates a new post with a `parent_id`
 * Unlisted posts are left out of the listing, but anyone with the link can read them
 * Post ids are random 12-character base62 strings (`0-9`, `a-z`, `A-Z`), so an unlisted link can't be guessed
